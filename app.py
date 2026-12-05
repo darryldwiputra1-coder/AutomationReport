@@ -39,6 +39,15 @@ st.markdown("""
       linear-gradient(180deg, transparent 0%, #070d1fed 75%),
       url("app/static/galaxy-horizon.webp") 64% center / cover;
   }
+  [data-testid="stMainBlockContainer"] { padding-top: 1.5rem; }
+  [data-testid="stElementContainer"]:has([data-testid="stFormSubmitButton"],
+    [data-testid="stDownloadButton"], [data-testid="stLinkButton"]),
+  [data-testid="stElementContainer"]:has([data-testid="stFormSubmitButton"],
+    [data-testid="stDownloadButton"], [data-testid="stLinkButton"]) > div,
+  [data-testid="stFormSubmitButton"], [data-testid="stDownloadButton"],
+  [data-testid="stLinkButton"] { width: 100%; }
+  [data-testid="stFormSubmitButton"] button, [data-testid="stDownloadButton"] button,
+  [data-testid="stLinkButton"] a { width: 100%; min-height: 48px; }
 }
 </style>
 <section class="horizon" aria-label="Galaxy IMMA Horizon">
