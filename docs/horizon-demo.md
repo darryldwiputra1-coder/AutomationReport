@@ -27,3 +27,23 @@ limited or fails. In-process limits are 100 attempts per UTC day and at least
 Deploy on Streamlit Community Cloud with **app.py** as the entry point and
 Python 3.12. Public viewers can use the workspace without signing in.
 To preview locally, install `requirements.txt` and run `streamlit run app.py`.
+
+## Use it from your phone
+
+**Anywhere (recommended):** deploy on Streamlit Community Cloud as above, then
+open the app's `https://….streamlit.app` link on your phone. In the phone
+browser, choose **Add to Home Screen** to get a launcher icon.
+
+**At home or the office, on the same Wi-Fi:** on your computer, run
+
+```
+python launch_mobile.py
+```
+
+(`python3` on macOS or Linux). It prints an address such as
+`http://192.168.1.20:8501`, plus a QR code if the optional `segno` package is
+installed (`pip install segno`). Open that address on the phone, or scan the
+code with the camera. Keep the computer awake while you use it, and press
+Ctrl+C to stop. If the phone cannot connect, allow Python through the
+computer's firewall on private networks. Anyone on the same Wi-Fi can open the
+app while it runs, so use this on trusted networks only.
